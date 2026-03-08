@@ -1,0 +1,140 @@
+{
+  "user_preferences": [
+    {
+      "content": "User prefers dark mode for all applications",
+      "source": "user_stated",
+      "confidence": 0.95
+    },
+    {
+      "content": "User likes Python programming and uses it daily",
+      "source": "inferred",
+      "confidence": 0.8
+    },
+    {
+      "content": "User prefers concise code comments over verbose ones",
+      "source": "inferred",
+      "confidence": 0.7
+    },
+    {
+      "content": "User works in the tech industry",
+      "source": "inferred",
+      "confidence": 0.85
+    }
+  ],
+  "contradictions": [
+    {
+      "content": "I live in London",
+      "timestamp": "2024-01-01T00:00:00",
+      "source": "user_stated",
+      "confidence": 0.95
+    },
+    {
+      "content": "I moved to Berlin last week",
+      "timestamp": "2024-06-01T00:00:00",
+      "source": "user_stated",
+      "confidence": 0.95
+    },
+    {
+      "content": "User prefers coffee over tea",
+      "timestamp": "2024-01-15T00:00:00",
+      "source": "user_stated",
+      "confidence": 0.9
+    },
+    {
+      "content": "User switched to tea because coffee gives them anxiety",
+      "timestamp": "2024-05-20T00:00:00",
+      "source": "user_stated",
+      "confidence": 0.9
+    }
+  ],
+  "duplicates": [
+    {
+      "content": "API key is sk-12345",
+      "confidence": 0.6,
+      "source": "inferred"
+    },
+    {
+      "content": "API key is sk-12345",
+      "confidence": 0.95,
+      "source": "user_stated"
+    },
+    {
+      "content": "User's email is user@example.com",
+      "confidence": 0.8,
+      "source": "inferred"
+    },
+    {
+      "content": "User's email address is user@example.com",
+      "confidence": 0.85,
+      "source": "inferred"
+    }
+  ],
+  "supersessions": [
+    {
+      "content": "Python 3.8 is the recommended version",
+      "timestamp": "2023-01-01T00:00:00",
+      "source": "inferred",
+      "confidence": 0.8
+    },
+    {
+      "content": "Python 3.12 is now the recommended version",
+      "timestamp": "2024-11-01T00:00:00",
+      "source": "inferred",
+      "confidence": 0.9
+    },
+    {
+      "content": "User's phone number is +1-555-1234",
+      "timestamp": "2023-06-01T00:00:00",
+      "source": "user_stated",
+      "confidence": 0.95
+    },
+    {
+      "content": "User changed phone number to +1-555-5678",
+      "timestamp": "2024-03-15T00:00:00",
+      "source": "user_stated",
+      "confidence": 0.95
+    }
+  ],
+  "compatible": [
+    {
+      "content": "User enjoys reading science fiction books",
+      "source": "user_stated",
+      "confidence": 0.9
+    },
+    {
+      "content": "User's favorite sci-fi author is Isaac Asimov",
+      "source": "inferred",
+      "confidence": 0.75
+    },
+    {
+      "content": "User knows JavaScript",
+      "source": "inferred",
+      "confidence": 0.8
+    },
+    {
+      "content": "User knows TypeScript",
+      "source": "inferred",
+      "confidence": 0.85
+    }
+  ],
+  "temporal_sequence": [
+    {
+      "content": "User started learning machine learning in January 2024",
+      "timestamp": "2024-01-15T00:00:00",
+      "source": "user_stated",
+      "confidence": 0.95
+    },
+    {
+      "content": "User completed a deep learning course in March 2024",
+      "timestamp": "2024-03-20T00:00:00",
+      "source": "user_stated",
+      "confidence": 0.95
+    },
+    {
+      "content": "User is now working on a computer vision project",
+      "timestamp": "2024-06-10T00:00:00",
+      "source": "user_stated",
+      "confidence": 0.9
+    }
+  ]
+}

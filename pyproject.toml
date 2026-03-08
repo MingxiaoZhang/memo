@@ -1,0 +1,45 @@
+[project]
+name = "selective-forgetting"
+version = "0.1.0"
+description = "Memory Decay & Pruning for Long-Lived AI Agents"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=0.4.0",
+    "anthropic>=0.18.0",
+    "openai>=1.0.0",
+    "httpx>=0.25.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "apscheduler>=3.10.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.21.0",
+    "pytest-mock>=3.11.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_backend"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+
+# Markers for different test types
+markers = [
+    "unit: Fast unit tests with mocked dependencies",
+    "integration: Integration tests with real dependencies (ChromaDB, LLM APIs)",
+    "e2e: End-to-end workflow tests",
+    "slow: Tests that take > 10 seconds",
+    "llm: Tests that call real LLM APIs (costs money)",
+]
+
+# Strict marker checking
+addopts = "--strict-markers"
